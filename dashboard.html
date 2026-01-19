@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fitzpatrick Skin Tone Detector</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- MediaPipe -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Fitzpatrick Skin Tone Detector</h1>
+    <p class="subtitle">
+      Upload a clear, well-lit photo with your face visible.
+    </p>
+
+    <label class="upload-box">
+      <input type="file" id="upload" accept="image/*" />
+      <span>Upload Image</span>
+    </label>
+
+    <div class="tips">
+  <div class="tip">
+    <span class="icon">📸</span>
+    <span class="tooltip">Make sure your face is fully visible and centered.</span>
+  </div>
+
+  <div class="tip">
+    <span class="icon">💡</span>
+    <span class="tooltip">Use natural, even lighting. Avoid shadows.</span>
+  </div>
+
+  <div class="tip">
+    <span class="icon">🎭</span>
+    <span class="tooltip">Avoid filters or heavy makeup.</span>
+  </div>
+
+  <div class="tip">
+    <span class="icon">👥</span>
+    <span class="tooltip">Only one face should be visible.</span>
+  </div>
+
+  <div class="tip">
+    <span class="icon">🔍</span>
+    <span class="tooltip">Use a clear, non-blurry image.</span>
+  </div>
+
+  <div class="tip">
+    <span class="icon">🛡️</span>
+    <span class="tooltip">Your image stays on your device.</span>
+  </div>
+</div>
+
+
+    <canvas id="canvas"></canvas>
+
+    <div class="output">
+      <div class="color-preview">
+        <div id="colorBox"></div>
+        <p id="colorCode">—</p>
+      </div>
+
+      <p id="result" class="result-text"></p>
+      <p id="error" class="error-text"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

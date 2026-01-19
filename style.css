@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f7f7f7, #ececec);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: white;
+  width: 420px;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.6rem;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.upload-box {
+  display: inline-block;
+  padding: 12px 18px;
+  background: #111;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.upload-box input {
+  display: none;
+}
+
+canvas {
+  display: none;
+}
+
+.output {
+  margin-top: 20px;
+}
+
+.color-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+#colorBox {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+}
+
+#colorCode {
+  font-weight: 600;
+}
+
+.result-text {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.error-text {
+  color: #c0392b;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+
+.tips {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+.tip {
+  position: relative;
+  cursor: pointer;
+}
+
+.icon {
+  font-size: 1.2rem;
+  background: #f1f1f1;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.tip:hover .icon {
+  background: #e0e0e0;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #111;
+  color: white;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 0.75rem;
+  width: max-content;
+  max-width: 180px;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  z-index: 10;
+}
+
+.tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 6px;
+  border-style: solid;
+  border-color: #111 transparent transparent transparent;
+}
+
+.tip:hover .tooltip {
+  opacity: 1;
+}
